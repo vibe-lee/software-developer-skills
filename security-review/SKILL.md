@@ -25,6 +25,10 @@ Use the changed code or design, entry points, data flows, authentication model, 
 - Check whether an existing guard actually executes on every relevant path; a nearby guard is not sufficient evidence.
 - Keep severity tied to realistic exposure and impact, and state what context would change the rating.
 
+## Safety rule
+
+Keep proofs local or in an authorized test environment; do not turn a review request into intrusive testing of a live target.
+
 ## Output and connections
 
 Report severity, affected path, preconditions, impact, evidence, and fix for each finding. No external service is required; scanners or advisory feeds are optional and must be configured by the user or project. In plain chat, review supplied material and avoid declaring the whole system secure from a partial excerpt.

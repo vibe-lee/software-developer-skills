@@ -25,6 +25,10 @@ Current prompt and variables, task contract, failure examples, model and setting
 - Keep secrets and private production examples out of committed prompt files.
 - A passing small test set does not prove broad stability; report coverage limits.
 
+## Safety rule
+
+Do not replace a production prompt from a single favorable example; compare representative cases and retain a rollback version.
+
 ## Output and connections
 
 Return a prompt diff, test cases and results, rollout recommendation, and rollback trigger. A prompt registry is optional; use the project's repository when available. In chat, draft a versioned change and mark unrun evaluations. See [prompting guidance](https://developers.openai.com/api/docs/guides/prompting) and [evaluation best practices](https://developers.openai.com/api/docs/guides/evaluation-best-practices).

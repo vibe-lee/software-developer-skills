@@ -25,6 +25,10 @@ Use the observed and expected behavior, reproduction steps, logs or stack traces
 - When reproduction is intermittent, record frequency and conditions; compare multiple runs or an isolating experiment before declaring a cause.
 - A fix is supported when the original failure is explained, a regression check detects it, and the relevant path passes after the change.
 
+## Safety rule
+
+If the reproduction can charge, delete, notify, or otherwise affect real users, use a safe fixture or isolated environment before running it.
+
 ## Output and connections
 
 Give the symptom, evidence, root cause or current hypothesis, fix, and verification. No service is required; logs, debugger, and test tools help. In plain chat, reason from supplied artifacts and propose the next discriminating check. For intermittent failures, do not claim success from one passing run; state the limits of verification.

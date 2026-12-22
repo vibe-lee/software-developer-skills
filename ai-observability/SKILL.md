@@ -25,6 +25,10 @@ AI workflow, model and tool boundaries, current telemetry, privacy policy, volum
 - Quality cannot be inferred from latency or token count alone.
 - Label estimated cost separately from billed cost when pricing or usage detail is incomplete.
 
+## Safety rule
+
+Capture prompt or response content only under the project's privacy policy, with access controls, redaction, and retention appropriate to the data.
+
 ## Output and connections
 
 Return a telemetry schema, instrumentation map, privacy choices, and example incident queries. OpenTelemetry or an observability platform is optional; existing logs and traces can be mapped first. In chat, draft the schema without claiming live measurements. Consult current [OpenTelemetry GenAI conventions](https://opentelemetry.io/docs/specs/semconv/gen-ai/).

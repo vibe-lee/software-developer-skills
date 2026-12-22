@@ -25,6 +25,10 @@ Task definition, user journeys, failure reports, sample inputs and outputs, curr
 - Calibrate model graders against human judgments before relying on them for a release gate.
 - Do not claim a model is safe or accurate outside the tested distribution.
 
+## Safety rule
+
+Sanitize production examples and keep evaluation cases out of the prompt or model development set when they are used as an independent release gate.
+
 ## Output and connections
 
 Return an evaluation plan, case schema, rubric, baseline, thresholds, and reporting format. No specific platform is required; use project fixtures or an available evaluation service. In chat, draft cases from supplied examples without claiming a run. See [evaluation best practices](https://developers.openai.com/api/docs/guides/evaluation-best-practices) and [NIST AI RMF](https://www.nist.gov/itl/ai-risk-management-framework).

@@ -25,6 +25,10 @@ User task and quality floor, primary and candidate models, latency and cost limi
 - Do not treat a low-quality answer as success merely because it is fast or cheap.
 - Retries of tool or business actions may duplicate side effects; guard them explicitly.
 
+## Safety rule
+
+A fallback must satisfy the workload's data, tool, and output constraints; otherwise return a bounded failure or escalate.
+
 ## Output and connections
 
 Return a failure-to-response matrix, routing criteria, quality evidence, and recovery plan. Provider connections are optional for live tests; use supplied contracts and evaluation results in chat. Verify current provider capabilities before naming APIs or limits.

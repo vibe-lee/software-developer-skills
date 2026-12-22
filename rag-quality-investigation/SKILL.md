@@ -25,6 +25,10 @@ Problem questions, expected sources and answers, corpus snapshot, ingestion and 
 - A higher retrieval score is not proof of answer quality; measure both stages.
 - Never bypass document permissions to improve recall.
 
+## Safety rule
+
+Preserve document access controls during retrieval experiments; improving recall must not expose restricted content.
+
 ## Output and connections
 
 Return a stage-by-stage failure trace, cause or next experiment, fix, and evaluation results. Vector-store and tracing connections are optional; pasted retrieved chunks and responses suffice for an offline diagnosis. Do not expose restricted documents in examples.

@@ -45,6 +45,14 @@ These general engineering and AI skills remain in this repository. Frontend, bac
 | [ai-observability](ai-observability/README.md) | Instrument AI latency, errors, cost, and quality signals. |
 | [model-fallback-design](model-fallback-design/README.md) | Design safe behavior when an AI model fails. |
 
+## Prompt and safety examples
+
+Every skill has an `examples.md` with requests that should and should not activate it. Skills involving live systems, sensitive data, external writes, or irreversible changes also include a concrete safety example and a matching rule in `SKILL.md`. These examples describe expected behavior; live client activation and output quality require separate testing.
+
+## Naming convention
+
+Skill folders use lowercase words separated by hyphens, and the `name` in `SKILL.md` matches the folder. Use `domain-job` when a platform or domain changes how the job is done, such as `terraform-plan-review`; use a short job name when the context is already clear, such as `code-review`. Treat published names as stable installation paths.
+
 ## Optional connections
 
 GitHub or a security scanner can supply live vulnerability alerts. AI tracing and evaluation services can supply production examples and run results. All 15 skills can work from repository files, sanitized records, and supplied logs without those connections. Keep credentials in the host app or project secret store.
